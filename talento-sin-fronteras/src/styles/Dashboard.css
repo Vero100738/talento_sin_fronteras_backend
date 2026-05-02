@@ -1,0 +1,215 @@
+.dashboard-layout {
+  display: grid;
+  grid-template-columns: 200px 1fr 80px;
+  gap: 2rem;
+  height: 100vh;
+  width: 100vw;
+  margin: 0;
+  padding: 0;
+  background: #eaedf0; /* 👈 fondo uniforme */
+}
+
+/* Quitar fondos internos */
+.dashboard-main,
+.chart-container,
+.table-container,
+.stats-grid {
+  background: transparent; /* 👈 sin fondo adicional */
+  box-shadow: none;        /* 👈 opcional, elimina sombras */
+}
+
+.dashboard-layout {
+  background: #b4dbeb;
+}
+
+.chart-container,
+.table-container,
+.stats-grid {
+  background: #fff;        /* 👈 tarjetas blancas */
+  border-radius: 12px;
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+  padding: 1.5rem;
+}
+
+
+/* Área central */
+.dashboard-main {
+  background: transparent; /* 👈 evita que tape el fondo */
+  padding: 2rem;
+}
+
+/* Contenedores internos */
+.chart-container,
+.table-container,
+.stats-grid {
+  background: #ebf6fc;        /* 👈 se ven como tarjetas sobre el fondo */
+  border-radius: 12px;
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+  padding: 1.5rem;
+}
+
+/* Panel izquierdo */
+.left-panel {
+  background: #185a9d;
+  display: flex;
+  flex-direction: column;  
+  align-items: center;     
+  padding: 5rem 1rem;
+  gap: 2.5rem;                
+}
+
+.publish-btn {
+  background: #b5d3ee;
+  border: none;
+  border-radius: 7px;
+  padding: 1rem;
+  color: #000000;              /* 👈 texto blanco para contraste */
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+  width: 100%;              /* 👈 cada botón ocupa todo el ancho */
+  text-align: center;
+}
+
+.publish-btn:hover {
+  background: #4facfe;
+  transform: scale(1.05);   /* 👈 efecto al pasar el mouse */
+}
+
+/* Panel derecho */
+.right-panel {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 3rem;
+  align-items: left;
+}
+
+.side-icon {
+  margin-top: 0; 
+  font-size: 1.6rem;
+  color: #145699;
+  cursor: pointer;
+  transition: transform 0.2s, color 0.2s; 
+  margin-bottom: 0.5rem;
+  
+}
+
+.side-icon:hover {
+  transform: scale(1.2);
+  color: #cfd4d8;
+}
+
+/* Centro */
+.dashboard-main {
+  padding: 1rem; 
+}
+
+/* Título Dashboard */
+.dashboard-main h1 {
+  margin-top: 0;        /* 👈 elimina margen superior */
+  margin-bottom: 1rem;  /* 👈 espacio debajo */
+  font-size: 2rem;
+  font-weight: bold;
+  color: #000000;
+}
+
+
+
+/* Tarjetas métricas */
+.stats-grid {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  gap: 1rem;
+  margin: 2rem 0;
+}
+
+.stat-card {
+  flex: 3; 
+  background: #fff;
+  padding: rem;
+  border-radius: 12px;
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+/* Gráfica circular más compacta */
+.doughnut-chart {
+  width: 200px;      
+  height: 296px;     
+  margin: 1rem auto; 
+  flex: 1;             
+  max-width: 300px;    
+}
+
+.doughnut-chart h3 {
+  margin-top: 0;
+  margin-bottom: 1rem;
+  font-size: 1.6rem;  
+  font-weight: bold;
+  color: #000000;
+  text-align: center;  
+}
+
+/* Contenedor para poner gráficos lado a lado */
+.charts-row {
+  display: flex;
+  justify-content: space-around; 
+  align-items: flex-start;
+  gap: 6rem;
+  margin-top: 2rem;
+}
+
+/* Gráfico de barras más pequeño */
+.bar-chart {
+  flex: 2;              
+  max-width: 500px;     
+}
+
+
+/* Sección de tablas al final */
+.tables-section {
+  margin-top: 3rem; 
+}
+
+/* Contenedor de cada tabla */
+.table-container {
+  background: #fff;
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+  border-radius: 12px;
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+  overflow-x: auto; /* 👈 scroll horizontal si la tabla es muy ancha */
+}
+
+/* Títulos de las tablas */
+.table-container h3 {
+  margin-bottom: 1rem;
+  font-size: 1.6rem;
+  font-weight: bold;
+  color: #185a9d;
+}
+
+/* Estilo de la tabla */
+.table-container table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.table-container th,
+.table-container td {
+  padding: 0.75rem;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+.table-container th {
+  background: #f0f4f8;
+  font-weight: bold;
+}
+
+.table-container tr:hover {
+  background: #f9f9f9;
+}
